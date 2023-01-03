@@ -1,6 +1,8 @@
 # Copyright 2016-2019 Dirk Thomas
 # Licensed under the Apache License, Version 2.0
 
+import utils.transport
+import utils.session
 import argparse
 from collections import OrderedDict
 import os
